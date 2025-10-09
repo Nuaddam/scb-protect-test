@@ -4,7 +4,7 @@
 ก่อนที่จะเริ่มรัน Python Notebook กรุณาทำตามขั้นตอนต่อไปนี้เพื่อเตรียมสภาพแวดล้อมให้พร้อม:
 
 1. **Version Python:**
-   -**Python 3.11.3**
+   - **Python 3.11.3**
 
 2. **Create Virtual Environment:**
    - รันคำสั่งนี้เพื่อสร้าง virtual env:
